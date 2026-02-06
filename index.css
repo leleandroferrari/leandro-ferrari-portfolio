@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+    /* Swiss Dark Palette */
+    --color-swiss-dark: #0B0B0F;
+    /* Deep charcoal/black */
+    --color-swiss-light: #E1E1E6;
+    /* Off-white text */
+    --color-swiss-red: #FF2E2E;
+    /* Vibrant Swiss Red */
+    --color-swiss-gray: #8D8D99;
+    /* Muted text */
+    --color-swiss-surface: #1C1C21;
+    /* Cards/Surfaces */
+
+    /* Typography */
+    --font-sans: "Inter", "Plus Jakarta Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* Animations */
+    --animate-fade-in-up: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    --animate-reveal: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes reveal {
+        from {
+            clip-path: inset(100% 0 0 0);
+        }
+
+        to {
+            clip-path: inset(0 0 0 0);
+        }
+    }
+}
+
+@layer base {
+    body {
+        background-color: var(--color-swiss-dark);
+        color: var(--color-swiss-light);
+        font-family: var(--font-sans);
+        antialiased;
+    }
+
+    ::selection {
+        background-color: var(--color-swiss-red);
+        color: white;
+    }
+}
