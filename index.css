@@ -49,7 +49,8 @@
         background-color: var(--color-swiss-dark);
         color: var(--color-swiss-light);
         font-family: var(--font-sans);
-        antialiased;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
     }
 
     ::selection {
